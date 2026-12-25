@@ -8,7 +8,7 @@ import os
 from dotenv import load_dotenv
 load_dotenv()
 
-mcp = FastMCP("Weather Server")
+mcp = FastMCP("Weather Server",host="127.0.0.1",port=8001)
 
 
 
@@ -83,4 +83,4 @@ def get_forecast(city: str):
 
 
 if __name__ == "__main__":
-    mcp.run()
+    mcp.run(transport="streamable-http")

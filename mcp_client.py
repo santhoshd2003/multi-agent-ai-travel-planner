@@ -41,6 +41,10 @@ client = MultiServerMCPClient(
                 "OPENWEATHER_API_KEY": OPENWEATHER_API_KEY,
             },
         },
+        # "weather": {
+        #     "transport": "streamable_http",
+        #     "url": "http://127.0.0.1:8001/mcp",
+        # },
     }
 )
 
